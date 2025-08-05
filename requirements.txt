@@ -1,0 +1,11 @@
+# Core dependencies for Fibo Suite
+# Python 3.7+ required
+
+# Optional visualization dependencies
+matplotlib>=3.5.0
+numpy>=1.21.0
+
+# Development dependencies (optional)
+# pytest>=6.0.0
+# flake8>=4.0.0
+# black>=22.0.0 
